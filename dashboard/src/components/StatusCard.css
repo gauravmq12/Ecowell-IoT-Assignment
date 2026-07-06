@@ -1,0 +1,21 @@
+.status-card {
+  background: white;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 3px 10px rgba(0,0,0,.1);
+  text-align: center;
+}
+
+.status-card h3 {
+  margin: 10px 0;
+  color: #555;
+}
+
+.status-card h2 {
+  margin: 0;
+  color: #1976d2;
+}
+
+.status-icon {
+  font-size: 30px;
+}
